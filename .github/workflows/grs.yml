@@ -30,7 +30,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: wakatime
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&theme=vue-dark
+          options: username=mgsrizqi&layout=compact&langs_count=20&theme=vue-dark
           path: profile/wakatime.svg
           token: ${{ secrets.GH_PAT }}
 
