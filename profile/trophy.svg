@@ -1,8 +1,8 @@
 
     <svg
-      width="240"
-      height="615"
-      viewBox="0 0 240 615"
+      width="1240"
+      height="115"
+      viewBox="0 0 1240 115"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
@@ -168,8 +168,8 @@
         </svg>
         
         <svg
-          x="0"
-          y="125"
+          x="250"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -287,8 +287,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="125"
-          y="125"
+          x="375"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -369,7 +369,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 16.759999999999998px;
+        width: 16.8px;
       }
     }
     #Commits-rank-progress{
@@ -397,8 +397,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="0"
-          y="250"
+          x="500"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -507,8 +507,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="125"
-          y="250"
+          x="625"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -608,8 +608,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="0"
-          y="375"
+          x="750"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -727,8 +727,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="125"
-          y="375"
+          x="875"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -837,8 +837,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="0"
-          y="500"
+          x="1000"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
@@ -938,8 +938,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="125"
-          y="500"
+          x="1125"
+          y="0"
           width="115"
           height="115"
           viewBox="0 0 115 115"
