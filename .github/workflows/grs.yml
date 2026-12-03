@@ -45,7 +45,7 @@ jobs:
         with:
           username: ${{ github.repository_owner }}
           theme: algolia
-          output_path: ./profile/trophy.svg
+          file: profile/trophy.svg
           token: ${{ secrets.GH_PAT }}
 
       - name: Commit cards
