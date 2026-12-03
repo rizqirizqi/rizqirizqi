@@ -43,11 +43,11 @@ I also have been doing some web development projects for my clients. I always se
 <p align="center">
   <img src="./profile/stats.svg?v=2" alt="Github Stats"/>
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rizqirizqi&theme=vue-dark&mode=weekly&card_width=467&v=1" alt="Github Streak Stats"/>
+  <img src="./profile/streak.svg" alt="Github Streak Stats"/>
   <br />
   <img src="./profile/wakatime.svg" alt="Wakatime" />
   <br />
-  <img src="https://trophy.ryglcloud.net/?username=rizqirizqi&theme=algolia&column=5" alt="Github Trophy"/>
+  <img src="./profile/trophy.svg" alt="Github Trophy"/>
 </p>
 
 <hr>
