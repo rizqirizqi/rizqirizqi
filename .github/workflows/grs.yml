@@ -45,7 +45,7 @@ jobs:
         with:
           username: ${{ github.repository_owner }}
           theme: algolia
-          max-cols: 2
+          max-rows: 2
           file: profile/trophy.svg
           token: ${{ secrets.GH_PAT }}
 
