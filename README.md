@@ -48,6 +48,8 @@ I also have been doing some web development projects for my clients. I always se
   <img src="./profile/wakatime.svg" alt="Wakatime" />
   <br />
   <img src="./profile/trophy.svg" alt="Github Trophy"/>
+  <br/>
+  <a href="https://git-wrapped.com/profiles/rizqirizqi"><img src="https://git-wrapped.com/api/github/wrapped-card?username=rizqirizqi&theme=0" alt="My 2026 GitHub Wrapped"/></a>
 </p>
 
 <hr>
