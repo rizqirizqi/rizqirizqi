@@ -49,7 +49,7 @@ I also have been doing some web development projects for my clients. I always se
   <br />
   <img src="./profile/trophy.svg" alt="Github Trophy"/>
   <br/>
-  <a href="https://git-wrapped.com/profiles/rizqirizqi"><img src="https://git-wrapped.com/api/github/wrapped-card?username=rizqirizqi&theme=0" alt="My 2026 GitHub Wrapped"/></a>
+  <a href="https://git-wrapped.com/profiles/rizqirizqi"><img src="https://git-wrapped.com/api/github/wrapped-card?username=rizqirizqi&theme=2" alt="My 2026 GitHub Wrapped"/></a>
 </p>
 
 <hr>
