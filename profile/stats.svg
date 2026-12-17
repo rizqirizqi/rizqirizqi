@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mgs. M. Rizqi Fadhlurrahman&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 55, Total Commits  : 4439, Total PRs: 137, Total PRs Merged: 118, Merged PRs Percentage: 86.13, Total PRs Reviewed: 264, Total Issues: 26, PRs Commented: 971, PRs Reviewed: 931, Issues Commented: 24, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 55, Total Commits  : 4444, Total PRs: 137, Total PRs Merged: 118, Merged PRs Percentage: 86.13, Total PRs Reviewed: 264, Total Issues: 26, PRs Commented: 971, PRs Reviewed: 931, Issues Commented: 24, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 66.28567287571465;
+        stroke-dashoffset: 66.27899159735023;
       }
     }
   
